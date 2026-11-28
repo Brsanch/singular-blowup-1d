@@ -1,0 +1,18 @@
+name = "singular_blowup"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["SingularBlowup"]
+
+
+[leanOptions]
+pp.unicode.fun = true        # pretty-print `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.29.0"
+
+[[lean_lib]]
+name = "SingularBlowup"

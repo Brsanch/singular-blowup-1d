@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+title: "singular-blowup-1d: paper, Lean 4 checks and numerics for the singular self-similar profile of the 1D Hou–Luo model"
+type: software
+authors:
+  - family-names: Sanchez
+    given-names: Bryan
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0000-6080-5407"
+version: "1.0"
+repository-code: "https://github.com/Brsanch/singular-blowup-1d"
+license: CC-BY-4.0
+keywords:
+  - Hou–Luo model
+  - singular self-similar blowup
+  - stability of self-similar profiles
+  - Mellin transform
+  - linearized spectrum
+  - dynamic rescaling
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "Linear Spectral Theory and Conditional Nonlinear Stability of the Singular Self-Similar Profile of the 1D Hou–Luo Model"
+  authors:
+    - family-names: Sanchez
+      given-names: Bryan
+      affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0000-6080-5407"
+  year: 2026
+  month: 11
+  url: "https://github.com/Brsanch/singular-blowup-1d"
+  notes: "Preprint. Not peer reviewed. Version 1.0"

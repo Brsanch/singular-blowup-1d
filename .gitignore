@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
+# large/auxiliary run artifacts (keep small summary JSON tracked deliberately)
+results/*.npz
+results/*.npy
+results/figures/
+*.log
+
+# Lean: never commit the mathlib build (gigabytes). Keep lake-manifest.json
+# (the lockfile, pins exact mathlib/dep commits) tracked for reproducibility.
+lean/.lake/
+
+# local timestamp artifacts
+docs/timestamps/

@@ -1,0 +1,40 @@
+{
+  "title": "Linear Spectral Theory and Conditional Nonlinear Stability of the Singular Self-Similar Profile of the 1D Hou–Luo Model",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Chen, Huang and Li found numerically a singular self-similar profile of the Hou–Luo model, <span class=\"math inline\">\\(\\bar\\Omega(X)=(X-1)^{-1/2}\\mathbf 1_{X&gt;1}\\)</span>, <span class=\"math inline\">\\(\\bar\\Theta=\\frac\\pi2\\mathbf 1_{X&gt;1}\\)</span>, <span class=\"math inline\">\\((c_l,c_\\omega)=(2,-1)\\)</span>, proved it is a weak steady state, and conjectured asymptotic stability. We study perturbations of <span class=\"math inline\">\\(\\Omega\\)</span> supported in <span class=\"math inline\">\\(X&gt;1\\)</span>, with <span class=\"math inline\">\\(\\Theta\\)</span> fixed, in the gauge <span class=\"math inline\">\\(c_l=-U(1)\\)</span>, <span class=\"math inline\">\\(c_\\omega=-c_l/2\\)</span>. In the edge variable <span class=\"math inline\">\\(z=\\ln(X-1)\\)</span>, on <span class=\"math inline\">\\(L^2_\\sigma(\\mathbb R)\\)</span> for <span class=\"math inline\">\\(0&lt;\\sigma&lt;\\frac12\\)</span>, a Gamma-function Mellin multiplier conjugates the linearization to <span class=\"math inline\">\\(-2\\partial_z-e^{-z/2}\\)</span>. It therefore generates a <span class=\"math inline\">\\(C_0\\)</span>-semigroup of norm <span class=\"math inline\">\\(C_*(\\sigma)e^{-2\\sigma\\tau}\\)</span>, with spectrum <span class=\"math inline\">\\(\\{\\operatorname{Re}\\lambda\\le-2\\sigma\\}\\)</span> and no eigenvalues; <span class=\"math inline\">\\(C_*=1\\)</span> when <span class=\"math inline\">\\(\\sigma\\le\\frac14\\)</span>. This linear theory is gauge-dependent: if instead <span class=\"math inline\">\\(c_\\omega\\)</span> holds the edge amplitude of <span class=\"math inline\">\\(\\Omega\\)</span> fixed while that of <span class=\"math inline\">\\(\\Theta\\)</span> evolves, the resulting operator has, in the sense of distributions, <span class=\"math inline\">\\(L^2_\\sigma\\)</span> eigenfunctions for every <span class=\"math inline\">\\(\\operatorname{Re}\\lambda&gt;-2\\sigma\\)</span>, so no comparable statement holds. Nonlinearly we prove small-data stability only in a restricted class (pure-step perturbations, pinned support, the above gauge, <span class=\"math inline\">\\(G_0\\)</span> small in <span class=\"math inline\">\\(H^1_{1/4}\\cap H^{5/4}_{5/8}\\)</span>, and <span class=\"math inline\">\\(a(G_0)=0\\)</span>). A solution exists for all rescaled times, is unique among finite-dissipation solutions of an <span class=\"math inline\">\\(s\\)</span>-clock reformulation, has no point-mass defect at the edge for the Poisson-regularized product <span class=\"math inline\">\\(U_X\\Omega\\)</span>, and decays as <span class=\"math inline\">\\(e^{-2\\sigma\\tau}\\)</span> by transport to <span class=\"math inline\">\\(X\\to\\infty\\)</span> rather than by damping. Perturbations of <span class=\"math inline\">\\(\\Theta\\)</span> or of the support, and smooth data (the full conjecture), remain open. Floating-point computations are supporting evidence.</p><p>This record archives version 1.0 of the paper (PDF and LaTeX source) together with the Lean 4 checks and Python numerics of the repository github.com/Brsanch/singular-blowup-1d.</p>",
+  "creators": [
+    {
+      "name": "Sanchez, Bryan",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0000-6080-5407"
+    }
+  ],
+  "keywords": [
+    "Hou–Luo model",
+    "singular self-similar blowup",
+    "stability of self-similar profiles",
+    "Mellin transform",
+    "linearized spectrum",
+    "dynamic rescaling",
+    "Lean 4"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Brsanch/singular-blowup-1d",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2604.01868",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "Preprint. Not peer reviewed. MSC 2020: 35B44, 35B35, 35C06, 35Q35, 76B03."
+}
